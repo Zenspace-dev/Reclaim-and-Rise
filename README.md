@@ -1,10 +1,9 @@
-<<<<<<< HEAD
 # Reclaim-and-Rise-Coaching
 
 Paragraph about the business
 
 - **Live Site:** [Reclaim-and-Rise](Link)
-- **Repo:** [Repo link](url)
+- **Repo:** [Repo link]https://zenspace-dev.github.io/Reclaim-and-Rise/
 
 ## About
 
@@ -29,8 +28,8 @@ Paragraph Theme
 
 | Challenge | What it does | Where the code is |
 | --- | --- | --- |
-| A | Builds product cards with js | `show products function`|
-| H | --- | Event Listeners at the bottom on `script.js`|
+| G | Dark mode button to toggle between modes | `Header and script.js` |
+| H | Keeps the AI conversation in the chat-box | Event Listeners at the bottom on `script.js`|
 
 ## Built with
 
@@ -46,4 +45,5 @@ How to give my chatbot rules, using a system prompt.
 
 =======
 # Reclaim-and-Rise
->>>>>>> fe66b133eb6c6d457b2e8458527a6b3e1a5922c2
+
+
