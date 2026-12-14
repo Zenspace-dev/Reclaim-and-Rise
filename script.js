@@ -3,7 +3,7 @@ const proxyUrl = "https://proxy-key-q9bk.onrender.com/chat";
 const aiForm = document.getElementById("ai-form");
 const inputField = document.getElementById("user-input");
 const chatBox = document.getElementById("chat-box");
-const sendBtn = document.getElementById("ask-btn");
+const askBtn = document.getElementById("ask-btn");
 const statusText = document.getElementById("status-text");
 
 const systemPrompt = `You are a warm, supportive, and helpful AI assistant for Reclaim & Rise Coaching". 
@@ -24,8 +24,7 @@ the initial intake, Reclaim session which takes approximately one hour.
     -Thursday: 9am - 5pm
     Friday: 9am - 12pm
 - Location: Suite 3, 2036 Nowhere St. Lafayette, LA 80504
-- Tone & Rules: Be encouraging, clear, and concise (2-4 short sentences per reply unless more detail is asked).
-.`;
+- Tone & Rules: Be encouraging, clear, and concise (2-4 short sentences per reply unless more detail is asked).`;
 
 function addMessage(sender, text) {
     const msg = document.createElement("p");
@@ -34,7 +33,6 @@ function addMessage(sender, text) {
     chatBox.appendChild(msg);
     chatBox.scrollTop = chatBox.scrollHeight;
 }
-
     async function handleQuestionSubmit() {
         const userMessage = inputField.value.trim();
         if (!userMessage) 
@@ -44,8 +42,8 @@ function addMessage(sender, text) {
     // Show user message
  addMessage("You", userMessage);
     inputField.value = "";
-    sendBtn.disabled = true;
-    sendBtn.textContent = "Thinking...";
+    askBtn.disabled = true;
+    askBtn.textContent = "Thinking...";
     statusText.textContent = "Assistant is typing...";
 
     try {
@@ -82,7 +80,7 @@ const servicesText = document.getElementById('services-list');
 servicesBtn.addEventListener("click", function () {
     servicesText.classList.toggle('hidden');
 });
-const askBtn = document.getElementById("ask-btn");
+
 askBtn.addEventListener("click", handleQuestionSubmit);
 
 const quickButtons = document.querySelectorAll(".quick-btn");
