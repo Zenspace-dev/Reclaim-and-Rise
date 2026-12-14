@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Reclaim-and-Rise-Coaching
 
 Paragraph about the business
@@ -43,3 +44,6 @@ Paragraph Theme
 How to keep an API key out of my code using proxy server.
 How to give my chatbot rules, using a system prompt.
 
+=======
+# Reclaim-and-Rise
+>>>>>>> fe66b133eb6c6d457b2e8458527a6b3e1a5922c2
